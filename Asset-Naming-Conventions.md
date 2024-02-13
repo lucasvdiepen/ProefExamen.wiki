@@ -1,3 +1,5 @@
+For most files we use prefixes and/or suffixes.
+
 ### 3D Models (FBX Files)
 
 | Asset Type     | Prefix      | Suffix      |
