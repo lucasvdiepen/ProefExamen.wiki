@@ -1,4 +1,4 @@
-## 3D Models (FBX Files)
+### 3D Models (FBX Files)
 | Asset Type  | Prefix      | Suffix      |
 | -------------- | ----------- | ----------- |
 | Characters     | CH_         |
