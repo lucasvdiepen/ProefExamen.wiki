@@ -63,3 +63,11 @@
 | Universal Render Pipeline Asset | URP_        |
 | Post Process Volume Profile     | PP_         |
 | User Interface                  | UI_         |
+
+### Audio
+
+| Asset Type                      | Prefix      | Suffix      |
+| ------------------------------- | ----------- | ----------- |
+| Audio Clip                      | A_          |
+| Audio Mixer                     | MIX_        |
+| Dialogue Voice                  | DV_         |
