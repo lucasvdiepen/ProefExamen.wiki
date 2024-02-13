@@ -24,6 +24,9 @@ Assets
 ├── Sound
 ├── Animations
 ├── Fonts
+├── Editor
+|   └── ScriptableObjects
+|       └── LevelData
 └── Plugins
     └── TextMeshPro
 ```
