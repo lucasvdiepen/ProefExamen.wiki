@@ -18,3 +18,10 @@
 | Animation Controller | AC_         |
 | Avatar Mask          | AM_         |
 | Morph Target         | MT_         |
+
+### Prefabs
+| Asset Type           | Prefix      | Suffix      |
+| -------------------- | ----------- | ----------- |
+| Prefab               |             |
+| Prefab Instance      |             |
+| Scriptable Object    |             |
