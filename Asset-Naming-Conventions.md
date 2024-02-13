@@ -63,6 +63,7 @@
 | Universal Render Pipeline Asset | URP_        |
 | Post Process Volume Profile     | PP_         |
 | User Interface                  | UI_         |
+| Scene                           |             |
 
 ### Audio
 
