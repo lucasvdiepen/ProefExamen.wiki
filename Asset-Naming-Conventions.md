@@ -71,3 +71,15 @@
 | Audio Clip                      | A_          |
 | Audio Mixer                     | MIX_        |
 | Dialogue Voice                  | DV_         |
+
+### User Interface
+
+| Asset Type                      | Prefix      | Suffix      |
+| ------------------------------- | ----------- | ----------- |
+| Font                            | Font_       |
+
+### Effects
+
+| Asset Type                      | Prefix      | Suffix      |
+| ------------------------------- | ----------- | ----------- |
+| Particle System                 | PS_         |
