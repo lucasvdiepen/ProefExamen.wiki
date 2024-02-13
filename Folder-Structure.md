@@ -19,6 +19,7 @@ Assets
 ├── Scripts
 |   ├── UI
 |   ├── Gameplay
+|   ├── Utils
 |   └── Editor
 ├── Sound
 ├── Fonts
