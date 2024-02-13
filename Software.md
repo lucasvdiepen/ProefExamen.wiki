@@ -1,0 +1,12 @@
+All software used during this project:
+
+| Name                 | Version     | Description              |
+| -------------------- | ----------- | ------------------------ |
+| Unity                | 2022.3.12f1 | Game engine              |
+| Blender              | 4.0         | 3D Models                |
+| Photoshop            | newest      | Textures, Sprites and UI |
+| Discord              | N/A         | Communication            |
+| Teams (Office 365)   | N/A         | Files                    |
+| Git                  | N/A         | Source control           |
+| GitHub               | N/A         | Project host             |
+| GitHub Desktop       | N/A         | Source control Interface |
