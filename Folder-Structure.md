@@ -22,7 +22,8 @@ Assets
 |   ├── Utils
 |   └── Editor
 ├── Sound
+├── Animations
 ├── Fonts
-├── Plugins
-|   └── TextMeshPro
+└── Plugins
+    └── TextMeshPro
 ```
