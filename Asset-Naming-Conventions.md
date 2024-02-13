@@ -1,5 +1,6 @@
 ### 3D Models (FBX Files)
-| Asset Type  | Prefix      | Suffix      |
+
+| Asset Type     | Prefix      | Suffix      |
 | -------------- | ----------- | ----------- |
 | Characters     | CH_         |
 | Vehicles       | VH_         |
@@ -8,3 +9,12 @@
 | Skeletal Mesh  | SK_         |
 | Skeleton       | SKEL_       |
 | Rig            | RIG_        |
+
+### Animations
+
+| Asset Type           | Prefix      | Suffix      |
+| -------------------- | ----------- | ----------- |
+| Animation Clip       | A_          |
+| Animation Controller | AC_         |
+| Avatar Mask          | AM_         |
+| Morph Target         | MT_         |
