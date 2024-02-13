@@ -1,8 +1,8 @@
 ## Branches
 
-When adding something new in the game always create a new branch.
+Always create a new branch when working on a new feature or fix.
 
-Branches are always formatted the following: `prefix/branch-name`.
+Branch names are always formatted the following: `prefix/branch-name`.
 
 Never use capital letters in branch names.
 
