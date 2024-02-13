@@ -15,6 +15,16 @@ Never use capital letters in branch names.
 
 ## Pull requests
 
-Always choose the `develop` branch as the target.
+Always choose the `develop` branch as the target branch.
 
-Create a draft pull requests when you want feedback but the branch is not ready for merging.
+### Draft
+
+We use draft pull requests for when you want feedback on your work but the branch is not ready for merging.
+
+If you marked your pull request ready for review but you've changed your mind, please convert the pull request back to draft.
+
+### Ready
+
+When a pull request is ready for review and not on draft, it will be merged when possible.
+
+Note: When a pull request is merged the branch will be deleted, so create a new branch from develop if you want to continue working.
