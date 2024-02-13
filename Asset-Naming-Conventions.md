@@ -20,8 +20,18 @@
 | Morph Target         | MT_         |
 
 ### Prefabs
+
 | Asset Type           | Prefix      | Suffix      |
 | -------------------- | ----------- | ----------- |
 | Prefab               |             |
 | Prefab Instance      |             |
 | Scriptable Object    |             |
+
+### Materials
+
+| Asset Type           | Prefix      | Suffix      |
+| -------------------- | ----------- | ----------- |
+| Material             | M_          |
+| Material Instance    | MI_         |
+| Physic Material      | PM_         |
+
