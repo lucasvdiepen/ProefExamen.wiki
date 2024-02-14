@@ -17,10 +17,11 @@ Assets
 |   ├── Props (Repeating objects to fill a level)
 |   └── Systems
 ├── Scripts
-|   ├── UI
-|   ├── Gameplay
-|   ├── Utils
-|   └── Editor
+|   ├── Editor
+|   └── Framework
+|       ├── UI
+|       ├── Utils
+|       └── Gameplay
 ├── Sound
 ├── Animations
 ├── Fonts
