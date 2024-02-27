@@ -22,8 +22,11 @@ Assets
 |   └── Framework
 |       ├── UI
 |       ├── Utils
+|       |   └── Libraries
 |       └── Gameplay
-|           └── LaneSystem
+|           ├── LaneSystem
+|           ├── MapData
+|           └── Values
 ├── Sound
 |   └── Songs
 ├── Animations
