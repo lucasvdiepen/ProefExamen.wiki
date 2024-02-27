@@ -228,9 +228,10 @@ foreach(GameObject gameObject in ExampleList)
 
 ### **Events**
 
-The **Action** name is written in UpperCamerCase and wil almost always start with 'On'.
+The **Action** name is written in UpperCamerCase if it is public and will almost always start with 'On'.
 **Unity Events** are written the same way as a `Action`.
 Both events need to have a summary.
+**Actions** are preferred over **Unity Events**.
 ```cs
 /// <summary>
 /// Event description.
