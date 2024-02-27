@@ -35,6 +35,14 @@ namespace ExampleNamespace
     }
 }
 ```
+When importing namespaces from the project that are self defined seperate them from integrated namespaces with whitespace.
+```cs
+using System.Collections;
+using UnityEngine;
+
+using ProefExamen.Framework.Utils;
+using ProefExamen.Framework.Gameplay.LaneSystem
+```
 
 ------
 
