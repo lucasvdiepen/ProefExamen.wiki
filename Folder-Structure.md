@@ -4,9 +4,9 @@ Always use PascalCase and never use whitespaces for files and folders.
 Assets
 ├── Art
 |   ├── 2D
-|       ├── Sprites
-|       └── UI
-|   ├── 3D
+|   |   ├── Sprites
+|   |   └── UI
+|   └── 3D
 |       ├── Props
 |       ├── Environment
 |       └── Creatures
