@@ -37,6 +37,13 @@ For most files we use prefixes and/or suffixes.
 | Material Instance    | MI_         |
 | Physic Material      | PM_         |
 
+### Sprites
+
+| Asset Type           | Prefix      | Suffix      |
+| -------------------- | ----------- | ----------- |
+| Spritesheet          | SH_         |
+| Sprite               | S_          |
+
 ### Textures
 
 | Asset Type                          | Prefix      | Suffix      |
