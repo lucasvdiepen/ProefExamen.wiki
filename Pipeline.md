@@ -6,3 +6,6 @@
 | Art lead      | Feline | Setting up the art style, checking/approving art. Checking PRs on the asset naming convention.       |
 | Product owner | Joost  | Communication with the client, keeping track of the direction of the game.                           |
 | Note-taker    | Piter  | Taking notes during meetings.                                                                        |
+
+## Communication
+We use Discord for our internal communication and sharing WIP screenshots/gifs.
