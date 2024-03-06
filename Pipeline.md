@@ -1,0 +1,8 @@
+## Roles
+| Role          | Name   | Responsibilities                                                                                     |
+| ------------- | ------ | ---------------------------------------------------------------------------------------------------- |
+| Scrum master  | Amy    | Planning, keeping track of trello.                                                                   |
+| Dev lead      | Lucas  | Setting up conventions, checking PRs on code quality and conventions.                                |
+| Art lead      | Feline | Setting up the art style, checking/approving art. Checking PRs on the asset naming convention.       |
+| Product owner | Joost  | Communication with the client, keeping track of the direction of the game.                           |
+| Note-taker    | Piter  | Taking notes during meetings.                                                                        |
