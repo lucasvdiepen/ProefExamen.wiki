@@ -9,3 +9,6 @@
 
 ## Communication
 We use Discord for our internal communication and sharing WIP screenshots/gifs.
+
+## Files
+We store documents related to the project in Teams. Such as meeting notes and sprint review presentations.
