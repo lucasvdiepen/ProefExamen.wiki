@@ -7,6 +7,6 @@ All software used during this project:
 | Photoshop            | newest      | Textures, Sprites and UI |
 | Discord              | N/A         | Communication            |
 | Teams (Office 365)   | N/A         | Files                    |
-| Git                  | N/A         | Source control           |
+| Git                  | newest      | Source control           |
 | GitHub               | N/A         | Project host             |
-| GitHub Desktop       | N/A         | Source control Interface |
+| GitHub Desktop       | newest      | Source control Interface |
