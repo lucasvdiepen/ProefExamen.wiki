@@ -38,3 +38,8 @@ For creating textures, sprites and UI we use [Photoshop](https://github.com/luca
 For creating models we use [Blender](https://github.com/lucasvdiepen/ProefExamen/wiki/Software).
 * Maximum polycount is 600 per model.
 * Models are exported as FBX files.
+* Use a control rig with inversed kinematics for animations where needed.
+
+
+### Builds
+If new big features are merged. We will build and test it with everyone on tuesday at 14:00.
