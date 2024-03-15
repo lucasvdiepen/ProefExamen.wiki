@@ -42,10 +42,10 @@ For creating models we use [Blender](https://github.com/lucasvdiepen/ProefExamen
 * Models are exported as FBX files.
 * Use a control rig with inversed kinematics for animations where needed.
 
-### Builds
+## Builds
 If new big features are merged. We will build and test it with everyone on tuesday at 14:00.
 
-### Technical agreements
+## Technical agreements
 * Unity game view is set to `1080x1920`.
 * Everyone works in their own Unity scene for every feature or fix.
 * When a feature or fix is ready, it must be implemented in the development environment before it is merged.
