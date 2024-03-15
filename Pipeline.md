@@ -28,6 +28,8 @@ List of agreements:
 
 ## Assets
 
+All assets in the project should follow this [Asset Naming Convention](https://github.com/lucasvdiepen/ProefExamen/wiki/Asset-Naming-Conventions).
+
 ### Textures
 For creating textures, sprites and UI we use [Photoshop](https://github.com/lucasvdiepen/ProefExamen/wiki/Software).
 * PNG file format.
