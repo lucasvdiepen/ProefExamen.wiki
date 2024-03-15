@@ -13,7 +13,8 @@
 * All folders, files, code, commits and documentation on GitHub.
 
 ### Dutch
-* All meeting notes and presentations stored on Teams.
+* All meeting notes, presentations and other files stored on Teams.
+* Discord.
 
 ## Code Convention
 
@@ -28,6 +29,8 @@ An overview of all software used can be found [here](https://github.com/lucasvdi
 
 ## Communication
 We use Discord for our internal communication and sharing WIP screenshots/gifs.
+
+We use threads on Discord to discuss in subject categories. For example, a thread could be named `Win Screen`. In this thread we can send images and discuss this specific subject.
 
 ## Files
 We store documents related to the project on Teams. Such as meeting notes and sprint review presentations.
@@ -71,3 +74,11 @@ If new big features are merged. We will build and test it with everyone on tuesd
 * Artists implement their own work in Unity and GitHub.
 * In the project, all the folders and file names are in English.
 * In the project, folders and file names don't have whitespaces, we use `UpperCamelCase` instead.
+
+## Pull requests
+* We work on seperate branches and make pull requests for every feature or fix.
+* The dev lead checks on all conventions in general and on script logic before it is merged.
+* The art lead checks if all art follows the styleguide before it is merged.
+* The art lead checks if all assets follow the asset naming convention before it is merged.
+* The feature or fix should be tested by the pull request author and someone else before it is merged.
+* The latest version of the develop branch should be merged in the feature or fix branch before it is merged.
