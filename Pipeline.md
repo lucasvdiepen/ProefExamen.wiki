@@ -37,6 +37,7 @@ List of agreements:
 ## Assets
 
 All assets in the project should follow this [Asset Naming Convention](https://github.com/lucasvdiepen/ProefExamen/wiki/Asset-Naming-Conventions).
+And should be ordered according to this [Folder Structure](https://github.com/lucasvdiepen/ProefExamen/wiki/Folder-Structure).
 
 ### Textures
 For creating textures, sprites and UI we use [Photoshop](https://github.com/lucasvdiepen/ProefExamen/wiki/Software).
