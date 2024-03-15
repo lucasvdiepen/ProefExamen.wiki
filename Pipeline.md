@@ -62,6 +62,18 @@ For creating models we use [Blender](https://github.com/lucasvdiepen/ProefExamen
 * Models are exported as FBX files.
 * Use a control rig with inversed kinematics for animations where needed.
 
+### 2D Animations
+For creating 2D animations we use [Animate](https://github.com/lucasvdiepen/ProefExamen/wiki/Software).
+* Canvas size is 512x512 pixels.
+* Framerate is 30 fps.
+* Exported as sprite sequences.
+
+### 3D Animations
+For creating 3D animations we use [Blender](https://github.com/lucasvdiepen/ProefExamen/wiki/Software).
+* Use control rig (with inverse kinematics if necessary).
+* Framerate is 30 fps.
+* Exported as fbx then seperate the mesh and animation clips in Unity.
+
 ## Builds
 If new big features are merged. We will build and test it with everyone on tuesday at 14:00.
 
