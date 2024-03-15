@@ -7,6 +7,14 @@
 | Product owner | Joost  | Communication with the client, keeping track of the direction of the game.                           |
 | Note-taker    | Piter  | Taking notes during meetings.                                                                        |
 
+## Language
+
+### English
+* All folders, files, code, commits and documentation on GitHub.
+
+### Dutch
+* All meeting notes and presentations stored on Teams.
+
 ## Software
 An overview of all software used can be found [here](https://github.com/lucasvdiepen/ProefExamen/wiki/Software).
 
