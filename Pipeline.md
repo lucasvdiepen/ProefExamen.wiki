@@ -15,6 +15,14 @@
 ### Dutch
 * All meeting notes and presentations stored on Teams.
 
+## Code Convention
+
+The Code Convention can be found [here](https://github.com/lucasvdiepen/ProefExamen/wiki/Code-Conventions).
+
+## Git Convention
+
+The Git Convention can be found [here](https://github.com/lucasvdiepen/ProefExamen/wiki/Git-Conventions).
+
 ## Software
 An overview of all software used can be found [here](https://github.com/lucasvdiepen/ProefExamen/wiki/Software).
 
@@ -54,7 +62,7 @@ For creating models we use [Blender](https://github.com/lucasvdiepen/ProefExamen
 ## Builds
 If new big features are merged. We will build and test it with everyone on tuesday at 14:00.
 
-## Technical agreements
+## Technical Agreements
 * Unity game view is set to `1080x1920`.
 * Everyone works in their own Unity scene for every feature or fix.
 * When a feature or fix is ready, it must be implemented in the development environment before it is merged.
